@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Mystery Box Viral</title>
+
+<style>
+body {
+  background: black;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+  padding-top: 100px;
+}
+.box {
+  width: 200px;
+  cursor: pointer;
+}
+#result {
+  margin-top: 20px;
+  font-size: 24px;
+  color: lime;
+}
+button {
+  margin-top: 20px;
+  padding: 15px;
+  background: green;
+  color: white;
+  border: none;
+}
+</style>
+
+</head>
+<body>
+
+<h1>🎁 MYSTERY BOX GRATIS</h1>
+
+<img src="https://i.ibb.co/3W3dT6L/mystery-box.png" class="box" onclick="openBox()">
+
+<div id="result"></div>
+
+<a id="claimBtn" href="https://heylink.me/pikatmaxwin" target="_blank" style="display:none;">
+  <button>💰 CLAIM HADIAH</button>
+</a>
+
+<script>
+function openBox() {
+  let hadiah = ["Rp 25.000","Rp 50.000","Rp 100.000","Bonus 150%"];
+  document.getElementById("result").innerHTML = "Membuka...";
+  
+  setTimeout(() => {
+    let random = hadiah[Math.floor(Math.random()*hadiah.length)];
+    document.getElementById("result").innerHTML = "Kamu dapat: " + random;
+    document.getElementById("claimBtn").style.display = "block";
+  }, 2000);
+}
+</script>
+
+</body>
+</html>
